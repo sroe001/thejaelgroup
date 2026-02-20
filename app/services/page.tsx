@@ -57,7 +57,7 @@ const services = [
 export default function ServicesPage() {
   return (
     <>
-      <Section variant="gradient" className="pt-32 pb-16">
+      <Section variant="gradient" className="pt-8 pb-16">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
             Our Services
@@ -126,7 +126,7 @@ export default function ServicesPage() {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-gray-700 mb-8">
-            Let's discuss how our services can help you achieve your goals. We offer a complimentary initial consultation to understand your needs.
+            Let{"'"}s discuss how our services can help you achieve your goals. We offer a complimentary initial consultation to understand your needs.
           </p>
           <Link href="/contact">
             <Button size="lg">

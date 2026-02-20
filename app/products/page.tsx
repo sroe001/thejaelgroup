@@ -78,7 +78,7 @@ export default function ProductsPage() {
   
   return (
     <>
-      <Section variant="gradient" className="pt-32 pb-16">
+      <Section variant="gradient" className="pt-8 pb-16">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
             Online Master Classes & Strategic Toolkits
@@ -170,7 +170,7 @@ export default function ProductsPage() {
                 
                 <div className="mb-6">
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                    What's Included
+                    What{"'"}s Included
                   </h3>
                   <ul className="space-y-2">
                     {product.features.map((feature, idx) => (

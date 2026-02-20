@@ -15,7 +15,7 @@ export default function Section({
 }: SectionProps) {
   const backgrounds = {
     white: 'bg-white',
-    gray: 'bg-gray-50',
+    gray: 'bg-white',
     gradient: 'bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50',
   }
   
@@ -23,7 +23,6 @@ export default function Section({
     <section
       id={id}
       className={cn(
-        'py-16 md:py-24 lg:py-32',
         backgrounds[variant],
         className
       )}

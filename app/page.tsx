@@ -1,13 +1,13 @@
 import Section from '@/components/Section'
 import Button from '@/components/Button'
-import { ArrowRight, Target, CheckCircle2, Zap } from 'lucide-react'
+import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
 
 export default function HomePage() {
   return (
     <>
-      <Section variant="gradient" className="pt-32 pb-20">
+      <Section variant="gradient" className="pt-16 pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
@@ -39,21 +39,39 @@ export default function HomePage() {
             <div className="relative bg-white p-8 rounded-3xl shadow-2xl">
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <Target className="h-8 w-8 text-blue-600 flex-shrink-0" />
+                  <Image
+                    src="/Images/strategic-planning.png"
+                    alt="Strategic Planning"
+                    width={48}
+                    height={48}
+                    className="h-12 w-auto flex-shrink-0 border border-black"
+                  />
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">Strategic Planning</h3>
                     <p className="text-gray-600">Transform your vision into actionable strategies</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <CheckCircle2 className="h-8 w-8 text-purple-600 flex-shrink-0" />
+                  <Image
+                    src="/Images/Executive Coaching.png"
+                    alt="Executive Coaching"
+                    width={48}
+                    height={48}
+                    className="h-12 w-auto flex-shrink-0 border border-black"
+                  />
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">Executive Coaching</h3>
                     <p className="text-gray-600">Develop leadership that drives results</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
-                  <Zap className="h-8 w-8 text-pink-600 flex-shrink-0" />
+                  <Image
+                    src="/Images/team-building.png"
+                    alt="Team Building"
+                    width={48}
+                    height={48}
+                    className="h-12 w-auto flex-shrink-0 border border-black"
+                  />
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">Team Building</h3>
                     <p className="text-gray-600">Create cohesive, high-performing teams</p>
@@ -66,13 +84,15 @@ export default function HomePage() {
       </Section>
       
       <Section variant="white">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Our Philosophy: Enjoyable, Effective, Simple
-          </h2>
-          <p className="text-xl text-gray-600">
-            We believe the best results come from an approach that's engaging, results-driven, and straightforward.
-          </p>
+        <div className="bg-yellow-500 py-[10px] px-4 mb-16">
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-4xl font-bold text-[#47034E] mb-4">
+              Our Philosophy: Enjoyable, Effective, Simple
+            </h2>
+            <p className="text-xl text-gray-900">
+              We believe the best results come from an approach that{"'"}s engaging, results-driven, and straightforward.
+            </p>
+          </div>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -93,8 +113,14 @@ export default function HomePage() {
           </div>
           
           <div className="text-center space-y-4 p-8 bg-purple-50 rounded-2xl">
-            <div className="flex items-center justify-center w-80 h-44 bg-purple-600 rounded-lg mb-4 mx-auto">
-              <span className="text-7xl">🎯</span>
+            <div className="flex items-center justify-center w-80 h-44 bg-purple-600 rounded-lg mb-4 mx-auto overflow-hidden">
+              <Image
+                src="/Images/Effective Proven Strategies.png"
+                alt="Effective Proven Strategies"
+                width={384}
+                height={224}
+                className="object-cover"
+              />
             </div>
             <h3 className="text-2xl font-bold text-gray-900">Effective</h3>
             <p className="text-gray-600">
@@ -103,8 +129,14 @@ export default function HomePage() {
           </div>
           
           <div className="text-center space-y-4 p-8 bg-pink-50 rounded-2xl">
-            <div className="flex items-center justify-center w-80 h-44 bg-pink-600 rounded-lg mb-4 mx-auto">
-              <span className="text-7xl">✨</span>
+            <div className="flex items-center justify-center w-80 h-44 bg-pink-600 rounded-lg mb-4 mx-auto overflow-hidden">
+              <Image
+                src="/Images/simple-clear-straightforward.png"
+                alt="Simple"
+                width={384}
+                height={224}
+                className="object-cover"
+              />
             </div>
             <h3 className="text-2xl font-bold text-gray-900">Simple</h3>
             <p className="text-gray-600">
@@ -151,7 +183,7 @@ export default function HomePage() {
               What Our Clients Say
             </h3>
             <blockquote className="text-lg text-gray-700 italic mb-6">
-              "The Jael Group transformed our approach to strategic planning. Their methods made complex challenges feel manageable and enjoyable. We've seen measurable improvements in team performance and overall business outcomes."
+              {"\""}The Jael Group transformed our approach to strategic planning. Their methods made complex challenges feel manageable and enjoyable. We{"'"}ve seen measurable improvements in team performance and overall business outcomes.{"\""}
             </blockquote>
             <div className="flex items-center space-x-4">
               <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full" />

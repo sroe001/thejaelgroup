@@ -54,7 +54,7 @@ const clients = [
 export default function SuccessPage() {
   return (
     <>
-      <Section variant="gradient" className="pt-32 pb-16">
+      <Section variant="gradient" className="pt-8 pb-16">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
             Client Success Stories
@@ -74,7 +74,7 @@ export default function SuccessPage() {
                 <span className="text-lg font-semibold text-gray-900">Featured Success Story</span>
               </div>
               <blockquote className="text-2xl text-gray-700 italic leading-relaxed mb-6">
-                "{testimonials[0].quote}"
+                {"\""}{testimonials[0].quote}{"\""}
               </blockquote>
               <div className="flex items-center space-x-4 mb-6">
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full flex-shrink-0" />
@@ -141,7 +141,7 @@ export default function SuccessPage() {
               >
               <Star className="h-5 w-5 text-yellow-500 fill-current mb-4" />
               <p className="text-gray-700 italic mb-6 leading-relaxed">
-                "{testimonial.quote}"
+                {"\""}{testimonial.quote}{"\""}
               </p>
               <div>
                 <p className="font-semibold text-gray-900">
