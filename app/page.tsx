@@ -8,6 +8,12 @@ export default function HomePage() {
   return (
     <>
       <Section variant="gradient" className="pt-16 pb-20">
+        <div className="text-center mb-12">
+          <h2 className="text-5xl font-bold text-black">
+            Welcome To The Jael Group
+          </h2>
+        </div>
+        
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">

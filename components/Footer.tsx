@@ -43,6 +43,16 @@ export default function Footer() {
                   Contact
                 </Link>
               </li>
+              <li>
+                <Link href="/privacy" style={{ color: '#000000' }}>
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" style={{ color: '#000000' }}>
+                  Terms of Use
+                </Link>
+              </li>
             </ul>
           </div>
           
